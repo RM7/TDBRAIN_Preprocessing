@@ -1,0 +1,11 @@
+# Python virtual environment
+.venv/
+
+# direnv environment
+.direnv/
+
+# flake install sentinel marker
+.venv/.tdbrain-requirements-installed
+
+# Python cache
+__pycache__/

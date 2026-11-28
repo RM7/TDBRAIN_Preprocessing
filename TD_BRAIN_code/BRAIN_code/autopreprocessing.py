@@ -953,7 +953,7 @@ class dataset:
                             marktrials = np.concatenate([marktrials,markedsegs],axis=0)
 
                     ''' data from the artifacts themselves '''
-                    self.artidata=np.zeros((ARTtrl.shape[0],self.data.shape[1],np.nanmax(np.diff(ARTtrl))))
+                    self.artidata=np.zeros((ARTtrl.shape[0],self.data.shape[0],np.nanmax(np.diff(ARTtrl))))  # artifact: trials × channels × max-artifact-samples
                     for i in range(ARTtrl.shape[0]):
                         self.artidata[i,:,:np.diff(ARTtrl[i,:])[0]] = self.data[:,ARTtrl[i,0]:ARTtrl[i,1]]
 
