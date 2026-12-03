@@ -10,7 +10,7 @@ Created on Mon Oct 26 11:55:28 2020
 from BRAIN_code.inout import FilepathFinder
 from BRAIN_code.interprocessing import interdataset as intds
 import numpy as np
-import pickle5 as pickle
+import pickle
 import os
 import pandas as pd
 import numpy as np
@@ -71,7 +71,7 @@ saveoutput.close()
 
 #%% Power Eyes Closed vs Eyes Open
 import numpy, scipy, pandas
-import pickle5 as pickle
+import pickle
 
 infile = open(root_dir + 'outputAlphaPower.npy', 'rb')
 output = pickle.load(infile)
